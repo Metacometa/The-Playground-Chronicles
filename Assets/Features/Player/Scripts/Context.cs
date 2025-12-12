@@ -4,14 +4,14 @@ namespace JRPG.Features.Player
 {
     public class Context
     {
-        public Movement Movement { get; set; }
+        // public Movement Movement { get; set; }
         public IState State { get; set; }
 
-        public Context SetMovement(Movement movement)
-        {
-            Movement = movement;
-            return this;
-        }
+        // public Context SetMovement(Movement movement)
+        // {
+        //     Movement = movement;
+        //     return this;
+        // }
 
         public Context SetState(IState state)
         {

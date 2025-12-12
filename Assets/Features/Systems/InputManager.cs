@@ -1,23 +1,24 @@
-using UnityEngine;
+using UnityEngine; 
 
 namespace JRPG.Systems
 {
     public class InputManager : MonoBehaviour
     {
-        public static InputManager Instance { get; private set; }
+        public Vector2 Movement { get; private set; }
 
-        // private In
+        private InputSystem_Actions _inputSystem;
 
         private void Awake()
         {
-            if (Instance == null) 
-                Instance = this;
-            else
-                Destroy(gameObject);
+            _inputSystem = new InputSystem_Actions();
+            _inputSystem.Gameplay.Enable();
+
+            Movement = Vector3.zero;
         }
 
         private void Update()
         {
+            Movement = _inputSystem.Gameplay.Movement.ReadValue<Vector2>();
             
         }
     }

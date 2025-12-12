@@ -1,27 +1,34 @@
 using JRPG.Features.Core;
+using JRPG.Systems;
+using UnityEngine;
+using Zenject;
 
 namespace JRPG.Features.Player.States
 {
     public class IdleState : IState
     {
-        public void Enter()
-        {
-            throw new System.NotImplementedException();
-        }
+        [Inject]
+        private InputManager _inputManager;
 
-        public void Exit()
+        [Inject]
+        private StateMachine _stateMachine;
+
+        public void CheckTransition()
         {
-            throw new System.NotImplementedException();
+            if (_inputManager.Movement != Vector2.zero)
+            {
+                _stateMachine.SetState<WalkState>();
+            }
         }
 
         public void UpdateLogic()
         {
-            throw new System.NotImplementedException();
+            Debug.Log("IdleState");
         }
 
         public void UpdatePhysics()
         {
-            throw new System.NotImplementedException();
+
         }
     }
 }

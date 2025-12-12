@@ -1,32 +1,30 @@
 using Zenject;
 using UnityEngine;
-using JRPG.Systems;
+using JRPG.Features.Core;
+using JRPG.Features.Player.States;
 
 namespace JRPG.Features.Player
 {
     public class Player : MonoBehaviour
     {
-        [Inject] 
-        private Movement _movement;
-
         [Inject]
-        private InputManager _inputManager;
+        private StateMachine _stateMachine;
 
-        private void Awake()
-        {
-            
-        }
+        // [Inject]
+        // public void Construct(StateMachine stateMachine)
+        // {
+        //     _stateMachine = stateMachine;
+        //     // _stateMachine.SetState<IdleState>();
+        // }
 
         private void Update()
         {
-            // Context.State?.UpdateLogic();
-            // state?.UpdateLogic();
+            _stateMachine.UpdateLogic();
         }
 
         private void FixedUpdate()
         {
-            // Context.State?.UpdatePhysics();
-            // state?.UpdatePhysics();
+            _stateMachine.UpdatePhysics();
         }
     }
 }
