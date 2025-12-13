@@ -17901,6 +17901,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JRPG.Infrastrucre.Installers.GameInstaller
   playerGameObject: {fileID: 1350120985}
+  playerMovementConfig: {fileID: 11400000, guid: c065ad1b394fde04ebd6c7a00711e283, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

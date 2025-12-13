@@ -1,4 +1,5 @@
 using JRPG.Features.Core;
+using JRPG.Features.Player.Movement;
 using JRPG.Systems;
 using UnityEngine;
 using Zenject;
@@ -13,6 +14,9 @@ namespace JRPG.Features.Player.States
         [Inject]
         private StateMachine _stateMachine;
 
+        [Inject]
+        private Animator _animator;
+
         public void CheckTransition()
         {
             if (_inputManager.Movement != Vector2.zero)
@@ -23,12 +27,11 @@ namespace JRPG.Features.Player.States
 
         public void UpdateLogic()
         {
-            Debug.Log("IdleState");
+            _animator.SetFloat("Speed", 0f);
         }
 
         public void UpdatePhysics()
         {
-
         }
     }
 }

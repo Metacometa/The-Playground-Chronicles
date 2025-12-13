@@ -11,23 +11,30 @@ namespace JRPG.Infrastrucre.Installers
     public class PlayerInstaller : MonoInstaller
     {
         [SerializeField] private GameObject playerGameObject;
+        [SerializeField] private PlayerMovementConfig playerMovementConfig;
 
         public override void InstallBindings()
         {
+            Container.Bind<PlayerMovementConfig>()
+                .FromInstance(playerMovementConfig)
+                .AsSingle();
+
+            Container.Bind<SpriteRenderer>().FromComponentOn(playerGameObject).AsSingle();
+            Container.Bind<Animator>().FromComponentOn(playerGameObject).AsSingle();
             Container.Bind<Rigidbody2D>().FromComponentOn(playerGameObject).AsSingle();
 
             Container.Bind<MovementController>().AsSingle();
             Container.Bind<IMovement>()
-                     .To<Movement>()
-                     .AsSingle();
+                .To<Movement>()
+                .AsSingle();
 
             Container.Bind<StateMachine>().AsSingle();
             Container.Bind<IdleState>().AsSingle();
             Container.Bind<WalkState>().AsSingle();
 
             Container.Bind<InputManager>()
-                     .FromNewComponentOnNewGameObject()
-                     .AsSingle();
+                .FromNewComponentOnNewGameObject()
+                .AsSingle();
         }
     }
 }

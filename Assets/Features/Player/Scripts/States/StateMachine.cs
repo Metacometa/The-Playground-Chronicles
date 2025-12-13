@@ -24,7 +24,11 @@ namespace JRPG.Features.Player.States
             _state = idleState;
         }
 
-        public void UpdateLogic() => _state.UpdateLogic();
+        public void UpdateLogic()
+        {
+            _state.CheckTransition();
+            _state.UpdateLogic();
+        }
         public void UpdatePhysics() => _state.UpdatePhysics();
         
         public void SetState<T>() where T : IState

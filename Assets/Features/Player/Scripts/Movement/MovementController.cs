@@ -16,9 +16,17 @@ namespace JRPG.Features.Player.Movement
         [Inject]
         private Rigidbody2D _rb;
 
+        [Inject]
+        private SpriteRenderer _sprite;
+
         public void Move()
         {
-            _movement.Tick(_inputManager.Movement, _rb);
+            var movement = _inputManager.Movement;
+
+            if (movement.x < 0f) _sprite.flipX = true;
+            else if (movement.x > 0f) _sprite.flipX = false;
+
+            _movement.Tick(movement, _rb);
         }
     }
 }

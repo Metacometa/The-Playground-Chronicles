@@ -18,6 +18,9 @@ namespace JRPG.Features.Player.States
         [Inject]
         private StateMachine _stateMachine;
 
+        [Inject]
+        private Animator _animator;
+
         public void CheckTransition()
         {
             if (_inputManager.Movement == Vector2.zero)
@@ -26,9 +29,14 @@ namespace JRPG.Features.Player.States
             }
         }
 
+        public void Exit()
+        {
+            _movementController.Move();
+        }
+
         public void UpdateLogic()
         {
-            Debug.Log("WalkState");
+            _animator.SetFloat("Speed", _inputManager.Movement.magnitude);
         }
 
         public void UpdatePhysics()
