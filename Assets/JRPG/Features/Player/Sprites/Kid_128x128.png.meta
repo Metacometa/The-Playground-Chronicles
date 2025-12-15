@@ -1,0 +1,536 @@
+fileFormatVersion: 2
+guid: 16176afbe00603749918ebc0dc23c797
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7119072624119840826
+    second: Kid_0
+  - first:
+      213: -3869425937448304398
+    second: Kid_1
+  - first:
+      213: -9038321477859666357
+    second: Kid_2
+  - first:
+      213: -3792375378404706144
+    second: Kid_3
+  - first:
+      213: -2179655387554016606
+    second: Kid_4
+  - first:
+      213: 5175257024697091773
+    second: Kid_5
+  - first:
+      213: -4375828580625235698
+    second: Kid_6
+  - first:
+      213: 2318560404252782288
+    second: Kid_7
+  - first:
+      213: -1188917414041775040
+    second: Kid_8
+  - first:
+      213: -3816575044585776028
+    second: Kid_9
+  - first:
+      213: -3424792370151862467
+    second: Kid_10
+  - first:
+      213: 5891418434508838265
+    second: Kid_11
+  - first:
+      213: 1892235880154412241
+    second: Kid_12
+  - first:
+      213: -4252748695311281517
+    second: Kid_13
+  - first:
+      213: -8627454578943897964
+    second: Kid_14
+  - first:
+      213: -4791271037465105715
+    second: Kid_15
+  - first:
+      213: 803661114332081823
+    second: Kid_16
+  - first:
+      213: 8149074699618369334
+    second: Kid_17
+  - first:
+      213: 2154603781370860432
+    second: Kid_18
+  - first:
+      213: 2458470510773070354
+    second: Kid_19
+  - first:
+      213: 3521657381511818982
+    second: Kid_20
+  - first:
+      213: 4426311498500556870
+    second: Kid_21
+  - first:
+      213: 3249010526574874717
+    second: Kid_Idle_Side_0
+  - first:
+      213: -7472266459689679147
+    second: Kid_Idle_Side_1
+  - first:
+      213: -1281786170373295231
+    second: Kid_Walk_Side_0
+  - first:
+      213: -2960433414706513237
+    second: Kid_Walk_Side_1
+  - first:
+      213: 7306045902874384454
+    second: Kid_Walk_Side_2
+  - first:
+      213: 9089977739698875180
+    second: Kid_Walk_Side_3
+  - first:
+      213: 657330584189898508
+    second: Kid_Walk_Side_4
+  - first:
+      213: 7745969888993540077
+    second: Kid_Walk_Side_5
+  - first:
+      213: -1393147092672776364
+    second: Kid_Walk_Side_6
+  - first:
+      213: 3339130837141085055
+    second: Kid_Walk_Side_7
+  - first:
+      213: 1693033621272349147
+    second: Kid_Nose-picking_Side_0
+  - first:
+      213: -546681202862202989
+    second: Kid_Nose-picking_Side_1
+  - first:
+      213: 8359260649434726335
+    second: Kid_Nose-picking_Side_2
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kid_Idle_Side_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5010042cddc61d20800000000000000
+      internalID: 3249010526574874717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Idle_Side_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d68123ae3d2d4890800000000000000
+      internalID: -7472266459689679147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18334ece44e263ee0800000000000000
+      internalID: -1281786170373295231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baab83f8e7d6ae6d0800000000000000
+      internalID: -2960433414706513237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64896812a0a446560800000000000000
+      internalID: 7306045902874384454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ba5fee796162e70800000000000000
+      internalID: 9089977739698875180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f83a20fae4f1900800000000000000
+      internalID: 657330584189898508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7f45af2963f7b60800000000000000
+      internalID: 7745969888993540077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457fe55b91c8aace0800000000000000
+      internalID: -1393147092672776364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Walk_Side_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bd85e0ec9f65e20800000000000000
+      internalID: 3339130837141085055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Nose-picking_Side_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd94bb4cb1dde7710800000000000000
+      internalID: 1693033621272349147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Nose-picking_Side_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fd30aa75cc968f0800000000000000
+      internalID: -546681202862202989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kid_Nose-picking_Side_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf357a754f020470800000000000000
+      internalID: 8359260649434726335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a956cdf06dc3bdf48b500ccef2edfd07
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Kid_0: 1133404888
+      Kid_1: -933748150
+      Kid_10: -692619403
+      Kid_11: 1254300161
+      Kid_12: 1311959463
+      Kid_2: -1108665428
+      Kid_3: 1058263817
+      Kid_4: -639669533
+      Kid_5: -782388408
+      Kid_6: 1306503073
+      Kid_7: -1911301076
+      Kid_8: 236424708
+      Kid_9: -119523392
+      Kid_Idle_Side_0: 3249010526574874717
+      Kid_Idle_Side_1: -7472266459689679147
+      Kid_Nose-picking_Side_0: 1693033621272349147
+      Kid_Nose-picking_Side_1: -546681202862202989
+      Kid_Nose-picking_Side_2: 8359260649434726335
+      Kid_Walk_Side_0: -1281786170373295231
+      Kid_Walk_Side_1: -2960433414706513237
+      Kid_Walk_Side_2: 7306045902874384454
+      Kid_Walk_Side_3: 9089977739698875180
+      Kid_Walk_Side_4: 657330584189898508
+      Kid_Walk_Side_5: 7745969888993540077
+      Kid_Walk_Side_6: -1393147092672776364
+      Kid_Walk_Side_7: 3339130837141085055
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
