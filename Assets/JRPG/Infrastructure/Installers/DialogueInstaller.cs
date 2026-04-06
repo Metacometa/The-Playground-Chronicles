@@ -2,7 +2,7 @@ using JRPG.Features.Dialogue;
 using UnityEngine;
 using Zenject;
 
-namespace JRPG.Infrastrucre.Installers
+namespace JRPG.Infrastructure.Installers
 {
     public class DialogueInstaller : MonoInstaller
     {

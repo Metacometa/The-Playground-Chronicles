@@ -5,7 +5,7 @@ using JRPG.Systems;
 using UnityEngine;
 using Zenject;
 
-namespace JRPG.Infrastrucre.Installers
+namespace JRPG.Infrastructure.Installers
 {
     public class PlayerInstaller : MonoInstaller
     {
