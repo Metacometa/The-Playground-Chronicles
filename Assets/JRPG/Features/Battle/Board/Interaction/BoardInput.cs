@@ -8,23 +8,28 @@ namespace JRPG.Features.Battle.Board
 {
     public class BoardInput : MonoBehaviour
     {
-        public event Action<Vector2Int> CellChosen;
+        public event Action<BoardCellSelection> CellSelected;
 
-        [SerializeField] private Camera mainCamera;
-        [Inject] private Tilemap _tilemap;
+        [Inject] private Camera _camera;
+        [Inject] private BoardContext _context;
+        [Inject] private BoardCoordinateMapper _boardCoordinateMapper;
 
         private void Update()
         {
             if (Mouse.current.leftButton.wasPressedThisFrame)
             {
                 Vector2 mouseScreenPosition = Mouse.current.position.ReadValue();
-                Vector3 mouseWorldPosition = mainCamera.ScreenToWorldPoint(mouseScreenPosition);
+                Vector3 mouseWorldPosition = _camera.ScreenToWorldPoint(mouseScreenPosition);
                 mouseWorldPosition.z = 0f;
 
-                Vector3Int cellPosition = _tilemap.WorldToCell(mouseWorldPosition);
+                Vector3Int tilePosition = _boardCoordinateMapper.WorldToTile(mouseWorldPosition);
+                Vector2Int boardPosition = _boardCoordinateMapper.WorldToBoard(mouseWorldPosition);
 
-                if (_tilemap.HasTile(cellPosition))
-                    CellChosen?.Invoke((Vector2Int)cellPosition);
+                if (_context.Tilemap.HasTile(tilePosition))
+                {
+                    BoardCellSelection boardCellSelection = new BoardCellSelection(tilePosition, boardPosition);
+                    CellSelected?.Invoke(boardCellSelection);
+                }
             }
         }
     }

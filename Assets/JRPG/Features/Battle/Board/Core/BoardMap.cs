@@ -1,18 +1,23 @@
 using System;
+using UnityEngine;
+using Zenject;
 
 namespace JRPG.Features.Battle.Board
 {
-    public class BoardMap
+    public class BoardMap : IInitializable
     {
-        private readonly BoardCell[,] _map;
+        private BoardCell[,] _map;
 
-        public int Width { get; }
-        public int Height { get; }
+        [Inject] private readonly BoardContext _context;
 
-        public BoardMap(int width, int height)
+        public void Initialize()
         {
-            Width = width;
-            Height = height;
+            _map = new BoardCell[_context.Bounds.Width, _context.Bounds.Height];
+        }
+
+        public BoardCell GetCell(Vector2Int index)
+        {
+            return GetCell(index.x, index.y);
         }
 
         public BoardCell GetCell(int x, int y)
@@ -25,8 +30,8 @@ namespace JRPG.Features.Battle.Board
 
         public bool HasCell(int x, int y)
         {
-            return 0 <= x && x < Width &&
-                   0 <= y && y < Height;
+            return 0 <= x && x < _context.Bounds.Width &&
+                   0 <= y && y < _context.Bounds.Height;
         }
     }
 }
