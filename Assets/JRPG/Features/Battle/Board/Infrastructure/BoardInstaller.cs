@@ -17,12 +17,17 @@ namespace JRPG.Features.Battle.Board
             
             Container.Bind<BoardInput>()
                 .FromNewComponentOnNewGameObject()
-                .AsSingle();
+                .AsSingle()
+                .NonLazy();
+                
+            Container.Bind<BoardSelector>()
+                .FromNewComponentOnNewGameObject()
+                .AsSingle()
+                .NonLazy();
 
             Container.Bind<BoardCoordinateMapper>().AsSingle();
-
-            Container.BindInterfacesAndSelfTo<BoardMap>().AsSingle();
-            Container.BindInterfacesAndSelfTo<BoardSelector>().AsSingle();
+            Container.Bind<BoardPathfinder>().AsSingle();
+            Container.Bind<BoardMap>().AsSingle();
         }
 
         private BoardContext CreateContext(InjectContext context)

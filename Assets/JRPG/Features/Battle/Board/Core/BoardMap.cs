@@ -4,21 +4,27 @@ using Zenject;
 
 namespace JRPG.Features.Battle.Board
 {
-    public class BoardMap : IInitializable
+    public class BoardMap
     {
         private BoardCell[,] _map;
 
-        [Inject] private readonly BoardContext _context;
+        private BoardContext _context;
 
-        public void Initialize()
+        public BoardMap(BoardContext context)
         {
+            _context = context;
+
             _map = new BoardCell[_context.Bounds.Width, _context.Bounds.Height];
+            for (int x = 0; x < _context.Bounds.Width; x++)
+            {
+                for (int y = 0; y < _context.Bounds.Height; y++)
+                {
+                    _map[x, y] = new BoardCell();
+                }
+            }
         }
 
-        public BoardCell GetCell(Vector2Int index)
-        {
-            return GetCell(index.x, index.y);
-        }
+        public BoardCell GetCell(Vector2Int index) => GetCell(index.x, index.y);
 
         public BoardCell GetCell(int x, int y)
         {
@@ -27,6 +33,8 @@ namespace JRPG.Features.Battle.Board
 
             return _map[x, y];
         }
+
+        public bool HasCell(Vector2Int index) => HasCell(index.x, index.y);
 
         public bool HasCell(int x, int y)
         {

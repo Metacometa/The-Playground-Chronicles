@@ -5,7 +5,7 @@ using Zenject;
 
 namespace JRPG.Features.Battle.Board
 {
-    public class BoardSelector : IInitializable, IDisposable
+    public class BoardSelector : MonoBehaviour
     {
         [Inject] private BoardContext _context;
         [Inject] private BoardInput _boardInput; 
@@ -13,12 +13,12 @@ namespace JRPG.Features.Battle.Board
         private Vector3Int? _selectedPosition = null;
         private Color _savedColor;
 
-        public void Initialize()
+        public void Awake()
         {
             _boardInput.CellSelected += Select;
         }
 
-        public void Dispose()
+        public void OnDestroy()
         {
             _boardInput.CellSelected -= Select;   
         }

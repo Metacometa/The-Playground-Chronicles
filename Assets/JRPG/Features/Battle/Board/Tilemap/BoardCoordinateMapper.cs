@@ -26,5 +26,25 @@ namespace JRPG.Features.Battle.Board
 
             return new Vector2Int(x, y);
         }
+
+        public Vector3Int BoardToTile(Vector2Int boardPosition)
+        {
+            int x = boardPosition.x + _context.Origin.x;
+            int y = boardPosition.y + _context.Origin.y;
+
+            return new Vector3Int(x, y);
+        }
+
+        public Vector3 BoardToCellCenterWorld(Vector2Int boardPosition)
+        {
+            Vector3Int tilePosition = BoardToTile(boardPosition);
+            return TileToCellCenterWorld(tilePosition);
+        }
+
+        public Vector3 TileToCellCenterWorld(Vector3Int tilePosition)
+        {
+            Vector3 centerWorldPosition = _context.Tilemap.GetCellCenterWorld(tilePosition);
+            return centerWorldPosition;
+        }
     }
 }
